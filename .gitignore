@@ -1,0 +1,23 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+.DS_Store
+Thumbs.db
+dashboard/app_backup.py
+
+# Raw and processed datasets
+data/*
+!data/.gitkeep
+
+# Large intermediate training files
+models/*
+!models/.gitkeep
+
+# Keep only the final Random Forest model
+!models/random_forest_final.joblib

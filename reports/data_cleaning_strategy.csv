@@ -1,0 +1,9 @@
+issue,records,decision,reason
+Missing values,0,No cleaning required,No missing values detected
+Duplicate rows,0,No cleaning required,No duplicate rows detected
+Duplicate customer IDs,0,No cleaning required,Customer IDs are unique
+Unknown education codes,345,Preserve and investigate,Original category meanings are undocumented
+Unknown marriage code,54,Preserve and investigate,Original category meaning is undocumented
+Customers with negative bills,1930,Preserve,Negative values may represent valid account adjustments
+Negative payment amounts,0,No cleaning required,No negative payment amounts detected
+Numerical outliers,See numerical_outlier_report.csv,Preserve and investigate,Statistical outliers are not automatically data errors
